@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://b5321ybsf8lb5" path="res://Scripts/pause_menu.gd" id="1_emv3i"]
 [ext_resource type="Shader" uid="uid://c02lx8bxy0vva" path="res://Shaders/pause_menu.gdshader" id="2_k0w1u"]
 [ext_resource type="FontFile" uid="uid://dbxd0y4xybjcr" path="res://Assets/Fonts/JMH Typewriter.ttf" id="3_1och7"]
+[ext_resource type="Theme" uid="uid://b84ks8nurdof2" path="res://Themes/theme_retro.tres" id="3_vmyb1"]
+[ext_resource type="FontFile" uid="uid://g2l10egnbkbu" path="res://Assets/Fonts/JMH Typewriter-Bold.ttf" id="4_bpi0q"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yqf6t"]
 shader = ExtResource("2_k0w1u")
@@ -28,6 +30,7 @@ mouse_filter = 2
 color = Color(1, 1, 1, 0.5137255)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1625257172]
+visible = false
 custom_minimum_size = Vector2(500, 45)
 offset_left = 24.0
 offset_top = 403.0
@@ -35,6 +38,7 @@ offset_right = 524.0
 offset_bottom = 578.0
 size_flags_horizontal = 4
 size_flags_vertical = 8
+theme = ExtResource("3_vmyb1")
 theme_override_constants/separation = 20
 alignment = 1
 
@@ -95,3 +99,112 @@ offset_bottom = 56.0
 theme_override_fonts/font = ExtResource("3_1och7")
 theme_override_font_sizes/font_size = 20
 text = "Hola Mundo"
+
+[node name="SettingsContainer" type="VBoxContainer" parent="." unique_id=1741281248]
+visible = false
+custom_minimum_size = Vector2(500, 300)
+anchors_preset = -1
+anchor_bottom = 0.031000001
+offset_left = 24.0
+offset_top = 263.0
+offset_right = 524.0
+offset_bottom = 588.912
+theme = ExtResource("3_vmyb1")
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="LabelMaster" type="Label" parent="SettingsContainer" unique_id=1197114836]
+layout_mode = 2
+text = "Volumen General"
+
+[node name="SliderMaster" type="HSlider" parent="SettingsContainer" unique_id=115653966]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="LabelMusic" type="Label" parent="SettingsContainer" unique_id=527782221]
+layout_mode = 2
+text = "Volumen Música"
+
+[node name="SliderMusic" type="HSlider" parent="SettingsContainer" unique_id=1758577100]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="LabelSFX" type="Label" parent="SettingsContainer" unique_id=575542114]
+layout_mode = 2
+text = "Volumen SFX"
+
+[node name="SliderSFX" type="HSlider" parent="SettingsContainer" unique_id=1382620581]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="OptionFPS" type="OptionButton" parent="SettingsContainer" unique_id=1259701923]
+layout_mode = 2
+
+[node name="CheckFullscreen" type="CheckButton" parent="SettingsContainer" unique_id=1165840236]
+layout_mode = 2
+text = "Pantalla completa"
+
+[node name="BtnControls" type="Button" parent="SettingsContainer" unique_id=760270153]
+layout_mode = 2
+text = "Controles"
+
+[node name="Back" type="Button" parent="SettingsContainer" unique_id=283016020]
+layout_mode = 2
+text = "Volver"
+
+[node name="ControlsContainer" type="VBoxContainer" parent="." unique_id=1404840442]
+custom_minimum_size = Vector2(500, 300)
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 23.0
+offset_top = -145.0
+offset_right = 523.0
+offset_bottom = 205.0
+grow_vertical = 2
+theme = ExtResource("3_vmyb1")
+theme_override_constants/separation = 8
+
+[node name="LabelInfo" type="Label" parent="ControlsContainer" unique_id=813491263]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_bpi0q")
+text = "Selecciona una acción y presiona la nueva tecla"
+
+[node name="BtnMoveUp" type="Button" parent="ControlsContainer" unique_id=1636451404]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_1och7")
+
+[node name="BtnMoveDown" type="Button" parent="ControlsContainer" unique_id=1868418040]
+layout_mode = 2
+
+[node name="BtnMoveLeft" type="Button" parent="ControlsContainer" unique_id=556092081]
+layout_mode = 2
+
+[node name="BtnMoveRight" type="Button" parent="ControlsContainer" unique_id=1504078972]
+layout_mode = 2
+
+[node name="BtnShootUp" type="Button" parent="ControlsContainer" unique_id=467355997]
+layout_mode = 2
+
+[node name="BtnShootDown" type="Button" parent="ControlsContainer" unique_id=889988112]
+layout_mode = 2
+
+[node name="BtnShootLeft" type="Button" parent="ControlsContainer" unique_id=448053652]
+layout_mode = 2
+
+[node name="BtnShootRight" type="Button" parent="ControlsContainer" unique_id=1764071981]
+layout_mode = 2
+
+[node name="BtnResetControls" type="Button" parent="ControlsContainer" unique_id=925597371]
+layout_mode = 2
+text = "Restaurar por defecto"
+
+[node name="BtnControlsBack" type="Button" parent="ControlsContainer" unique_id=251386498]
+layout_mode = 2
+text = "Volver"

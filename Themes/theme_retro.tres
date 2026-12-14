@@ -1,0 +1,43 @@
+[gd_resource type="Theme" format=3 uid="uid://b84ks8nurdof2"]
+
+[ext_resource type="FontFile" uid="uid://dbxd0y4xybjcr" path="res://Assets/Fonts/JMH Typewriter.ttf" id="1_x3u46"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ntvbv"]
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.30980393, 0.30980393, 0.30980393, 1)
+corner_detail = 1
+shadow_size = 3
+shadow_offset = Vector2(3, 3)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvimk"]
+bg_color = Color(0.22343749, 0.22343749, 0.22343749, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.31093752, 0.31093752, 0.31093752, 1)
+corner_detail = 1
+shadow_size = 3
+shadow_offset = Vector2(3, 3)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1wpw3"]
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.30980393, 0.30980393, 0.30980393, 1)
+corner_detail = 1
+shadow_size = 3
+shadow_offset = Vector2(3, 3)
+
+[resource]
+default_font = ExtResource("1_x3u46")
+default_font_size = 18
+Button/styles/hover = SubResource("StyleBoxFlat_ntvbv")
+Button/styles/normal = SubResource("StyleBoxFlat_kvimk")
+Button/styles/pressed = SubResource("StyleBoxFlat_1wpw3")
