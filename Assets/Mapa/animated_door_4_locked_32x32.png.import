@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cen0axebxteet"
-path="res://.godot/imported/Room_Builder_32x32.png-6bd2c777504ed5980f4e3b1b88948b60.ctex"
+uid="uid://535irqwdn21l"
+path="res://.godot/imported/animated_door_4_locked_32x32.png-e3dced0b432e213ed9a0678aa19ca00f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Room_Builder_32x32.png"
-dest_files=["res://.godot/imported/Room_Builder_32x32.png-6bd2c777504ed5980f4e3b1b88948b60.ctex"]
+source_file="res://Assets/Mapa/animated_door_4_locked_32x32.png"
+dest_files=["res://.godot/imported/animated_door_4_locked_32x32.png-e3dced0b432e213ed9a0678aa19ca00f.ctex"]
 
 [params]
 

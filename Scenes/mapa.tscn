@@ -1,0 +1,285 @@
+[gd_scene format=4 uid="uid://cm6urwb65ex68"]
+
+[ext_resource type="TileSet" uid="uid://hsbt2x8jow62" path="res://resources/mapa.res" id="1_v1efw"]
+[ext_resource type="TileSet" uid="uid://caav0ym1vxsri" path="res://resources/paredes.res" id="2_kkfvo"]
+[ext_resource type="TileSet" uid="uid://ckvflpk8e5xow" path="res://resources/puerta.res" id="3_kkfvo"]
+[ext_resource type="Texture2D" uid="uid://535irqwdn21l" path="res://Assets/Mapa/animated_door_4_locked_32x32.png" id="6_v1efw"]
+[ext_resource type="Texture2D" uid="uid://deywkyeygxa4w" path="res://Assets/Mapa/animated_door_4_32x32.png" id="7_v1efw"]
+[ext_resource type="Texture2D" uid="uid://nuw6ap2c2nqa" path="res://Assets/Mapa/puerta_derecha_32x64.png" id="8_v1efw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vq8sh"]
+atlas = ExtResource("7_v1efw")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a04ho"]
+atlas = ExtResource("7_v1efw")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xxtyk"]
+atlas = ExtResource("7_v1efw")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4jw8"]
+atlas = ExtResource("7_v1efw")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qpv4"]
+atlas = ExtResource("6_v1efw")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_no3ml"]
+atlas = ExtResource("6_v1efw")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wlgur"]
+atlas = ExtResource("6_v1efw")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ahop"]
+atlas = ExtResource("6_v1efw")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ctnk7"]
+atlas = ExtResource("8_v1efw")
+region = Rect2(160, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vmn0k"]
+atlas = ExtResource("8_v1efw")
+region = Rect2(192, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_siwtc"]
+atlas = ExtResource("8_v1efw")
+region = Rect2(224, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c0hg7"]
+atlas = ExtResource("6_v1efw")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_um40f"]
+atlas = ExtResource("6_v1efw")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ppa31"]
+atlas = ExtResource("6_v1efw")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmtrj"]
+atlas = ExtResource("6_v1efw")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0mymv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vq8sh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a04ho")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xxtyk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4jw8")
+}],
+"loop": 1,
+"name": &"Puerta Abierta",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qpv4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_no3ml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wlgur")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ahop")
+}],
+"loop": 1,
+"name": &"Puerta Cerrada",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ctnk7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vmn0k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_siwtc")
+}],
+"loop": 1,
+"name": &"Puerta Costado",
+"speed": 4.7
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c0hg7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_um40f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ppa31")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hmtrj")
+}],
+"loop": 1,
+"name": &"Puerta atrás",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8cxyx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8cxyx"]
+size = Vector2(577, 61)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_658jc"]
+size = Vector2(320, 29)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xuxf8"]
+size = Vector2(23, 258)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jfhai"]
+size = Vector2(190, 222)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i4kjx"]
+size = Vector2(15, 94)
+
+[node name="Mapa" type="Node2D" unique_id=1767836856]
+
+[node name="suelo" type="TileMapLayer" parent="." unique_id=1250312724]
+texture_filter = 1
+tile_map_data = PackedByteArray("AAD9//7/AAAnAA4AAAD9////AAAnAA4AAAD+//7/AAAnAA4AAAD+////AAAnAA4AAAD///7/AAAnAA4AAAD/////AAAnAA4AAAAAAP7/AAAnAA4AAAAAAP//AAAnAA4AAAABAP7/AAAnAA4AAAABAP//AAAnAA4AAAACAP7/AAAnAA4AAAACAP//AAAnAA4AAAD9/wAAAAAnAA4AAAD9/wEAAAAnAA4AAAD+/wAAAAAnAA4AAAD+/wEAAAAnAA4AAAD//wAAAAAnAA4AAAD//wEAAAAnAA4AAAABAAAAAAAnAA4AAAACAAAAAAAnAA4AAAAAAAIAAAAnAA4AAAAAAAMAAAAnAA4AAAABAAIAAAAnAA4AAAABAAMAAAAnAA4AAAACAAIAAAAnAA4AAAACAAMAAAAnAA4AAAD9/wIAAAAnAA4AAAD9/wMAAAAnAA4AAAD+/wIAAAAnAA4AAAD+/wMAAAAnAA4AAAD//wIAAAAnAA4AAAD//wMAAAAnAA4AAAD9//z/AAAnAA4AAAD9//3/AAAnAA4AAAD+//z/AAAnAA4AAAD+//3/AAAnAA4AAAD///z/AAAnAA4AAAD///3/AAAnAA4AAAAAAPz/AAAnAA4AAAAAAP3/AAAnAA4AAAABAPz/AAAnAA4AAAABAP3/AAAnAA4AAAACAPz/AAAnAA4AAAACAP3/AAAnAA4AAAD6//z/AAAnAA4AAAD6//3/AAAnAA4AAAD7//z/AAAnAA4AAAD7//3/AAAnAA4AAAD8//z/AAAnAA4AAAD8//3/AAAnAA4AAAD3//z/AAAnAA4AAAD3//3/AAAnAA4AAAD4//z/AAAnAA4AAAD4//3/AAAnAA4AAAD5//z/AAAnAA4AAAD5//3/AAAnAA4AAAD6/wIAAAAnAA4AAAD6/wMAAAAnAA4AAAD7/wIAAAAnAA4AAAD7/wMAAAAnAA4AAAD8/wIAAAAnAA4AAAD8/wMAAAAnAA4AAAD3/wIAAAAnAA4AAAD3/wMAAAAnAA4AAAD4/wIAAAAnAA4AAAD4/wMAAAAnAA4AAAD5/wIAAAAnAA4AAAD5/wMAAAAnAA4AAAD3/wEAAAAnAA4AAAD4/wEAAAAnAA4AAAD5/wEAAAAnAA4AAAD6/wEAAAAnAA4AAAD7/wEAAAAnAA4AAAD8/wEAAAAnAA4AAAD3//7/AAAnAA4AAAD4//7/AAAnAA4AAAD5//7/AAAnAA4AAAD6//7/AAAnAA4AAAD7//7/AAAnAA4AAAD8//7/AAAnAA4AAAADAPz/AAAnAA4AAAADAP3/AAAnAA4AAAAEAPz/AAAnAA4AAAAEAP3/AAAnAA4AAAAFAPz/AAAnAA4AAAAFAP3/AAAnAA4AAAAGAPz/AAAnAA4AAAAHAPz/AAAnAA4AAAAIAPz/AAAnAA4AAAAAAAAAAAAnAA4AAAAAAAEAAAAnAA4AAAACAAEAAAAnAA4AAAD8/wAAAAAnAA4AAAD7/wAAAAAnAA4AAAD7////AAAnAA4AAAD3////AAAnAA4AAAD3/wAAAAAnAA4AAAD4/wAAAAAnAA4AAAD5/wAAAAAnAA4AAAD6/wAAAAAnAA4AAAD6////AAAnAA4AAAD5////AAAnAA4AAAD4////AAAnAA4AAAD8////AAAnAA4AAAAGAP3/AAAnAA4AAAAHAP3/AAAnAA4AAAABAAQAAAAnAA4AAAACAAQAAAAnAA4AAAD5//v/AAAnAA4AAAD///v/AAAnAA4AAAAIAP3/AAAnAA4AAAAEAP7/AAA8AE4AAAADAP7/AAABABcAAAABAAEAAAAnAA4AAAADAP//AAAFABcAAAADAAAAAAAFABcAAAADAAEAAAAFABcAAAADAAIAAAAFABcAAAADAAMAAAAFABcAAAADAAQAAAAFABcAAAA=")
+tile_set = ExtResource("1_v1efw")
+
+[node name="paredes" type="TileMapLayer" parent="." unique_id=2052494476]
+tile_map_data = PackedByteArray("AAD4//v/AwAFABcAAAD3//v/AwAFABcAAAD4//r/AwABABcAAAD3//r/AwABABcAAAD6//r/AwABABcAAAD6//v/AwAFABcAAAD5//r/AwABABUAAAD7//r/AwABABcAAAD8//r/AwABABcAAAD9//r/AwABABcAAAD+//r/AwABABcAAAD///r/AwABABUAAAAAAPr/AwABABcAAAABAPr/AwABABcAAAACAPr/AwABABcAAAADAPr/AwABABcAAAAEAPr/AwABABcAAAAFAPr/AwABABcAAAAGAPr/AwABABcAAAAHAPr/AwABABcAAAD7//v/AwAFABcAAAD8//v/AwAFABcAAAD9//v/AwAFABcAAAD+//v/AwAFABcAAAD///v/AwABABYAAAAAAPv/AwAFABcAAAABAPv/AwAFABcAAAACAPv/AwAFABcAAAADAPv/AwAFABcAAAAEAPv/AwAFABcAAAAFAPv/AwAFABcAAAAGAPv/AwAFABcAAAAHAPv/AwAFABcAAAD5//v/AwABABYAAAAJAPz/AwA/AEoAAAADAP//AwBAAE0AAGADAAMAAwBAAE0AAGADAAQAAwBAAE0AAGAEAP7/AwBAAE0AAAAFAP7/AwABABcAAAAGAP7/AwABABcAAAAAAAQAAwA9AEsAAFD//wQAAwABABcAAAD+/wQAAwABABcAAAD9/wQAAwABABcAAAD8/wQAAwABABcAAAD6/wQAAwABABcAAAD5/wQAAwABABcAAAD7/wQAAwABABcAAAD4/wQAAwABABcAAAD3/wQAAwABABcAAAAHAP7/AwABABcAAAAIAP7/AwABABcAAAAIAPv/AwAFABcAAAAIAPr/AwABABcAAAADAAAAAwBAAE0AAGADAAIAAwBAAE0AAGADAAEAAwBAAE0AAGAEAP//AwAFABcAAAAFAP//AwAFABcAAAAGAP//AwAFABcAAAAHAP//AwAFABcAAAAIAP//AwAFABcAAAAIAAAAAwAFABcAAAAIAAEAAwAFABcAAAAIAAIAAwAFABcAAAAIAAMAAwAFABcAAAAHAAMAAwAFABcAAAAHAAQAAwAFABcAAAAIAAQAAwAFABcAAAAGAAQAAwAFABcAAAAFAAQAAwAFABcAAAAEAAMAAwAFABcAAAAFAAMAAwAFABcAAAAGAAMAAwAFABcAAAAHAAIAAwAFABcAAAAHAAEAAwAFABcAAAAHAAAAAwAFABcAAAAGAAAAAwAFABcAAAAGAAEAAwAFABcAAAAGAAIAAwAFABcAAAAFAAIAAwAFABcAAAAFAAEAAwAFABcAAAAEAAEAAwAFABcAAAAEAAAAAwAFABcAAAAFAAAAAwAFABcAAAAEAAIAAwAFABcAAAAEAAQAAwAFABcAAAADAP7/AwBCAEwAAGA=")
+tile_set = ExtResource("2_kkfvo")
+
+[node name="puerta" type="TileMapLayer" parent="paredes" unique_id=726226225]
+tile_map_data = PackedByteArray("AAD0//X/AAAAAAAAAAD0//b/AAAAAAEAAAD1//X/AAABAAAAAAD1//b/AAABAAEAAADw//X/AAAAAAAAAADw//b/AAAAAAEAAADx//X/AAABAAAAAADx//b/AAABAAEAAAA=")
+tile_set = ExtResource("3_kkfvo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="paredes/puerta" unique_id=144298313]
+texture_filter = 1
+position = Vector2(-208, -168.25)
+scale = Vector2(1.2031252, 1.2734377)
+sprite_frames = SubResource("SpriteFrames_0mymv")
+animation = &"Puerta Cerrada"
+autoplay = "Puerta Cerrada"
+frame_progress = 0.2916898
+
+[node name="puerta5" type="TileMapLayer" parent="paredes" unique_id=1815621835]
+tile_map_data = PackedByteArray("AAD0//X/AAAAAAAAAAD0//b/AAAAAAEAAAD1//X/AAABAAAAAAD1//b/AAABAAEAAADw//X/AAAAAAAAAADw//b/AAAAAAEAAADx//X/AAABAAAAAADx//b/AAABAAEAAAA=")
+tile_set = ExtResource("3_kkfvo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="paredes/puerta5" unique_id=1362537334]
+texture_filter = 1
+position = Vector2(-208, 141)
+scale = Vector2(1.2031252, 1.2460938)
+sprite_frames = SubResource("SpriteFrames_0mymv")
+animation = &"Puerta atrás"
+autoplay = "Puerta Cerrada"
+frame_progress = 0.5867702
+flip_h = true
+
+[node name="puerta6" type="TileMapLayer" parent="paredes" unique_id=1813137179]
+tile_map_data = PackedByteArray("AAD0//X/AAAAAAAAAAD0//b/AAAAAAEAAAD1//X/AAABAAAAAAD1//b/AAABAAEAAADw//X/AAAAAAAAAADw//b/AAAAAAEAAADx//X/AAABAAAAAADx//b/AAABAAEAAAA=")
+tile_set = ExtResource("3_kkfvo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="paredes/puerta6" unique_id=1717221188]
+texture_filter = 1
+position = Vector2(-15, 142)
+scale = Vector2(1.2031252, 1.2460938)
+sprite_frames = SubResource("SpriteFrames_0mymv")
+animation = &"Puerta atrás"
+autoplay = "Puerta Cerrada"
+frame_progress = 0.121894084
+flip_h = true
+
+[node name="puerta4" type="TileMapLayer" parent="paredes" unique_id=339992218]
+tile_map_data = PackedByteArray("AAD0//X/AAAAAAAAAAD0//b/AAAAAAEAAAD1//X/AAABAAAAAAD1//b/AAABAAEAAADw//X/AAAAAAAAAADw//b/AAAAAAEAAADx//X/AAABAAAAAADx//b/AAABAAEAAAA=")
+tile_set = ExtResource("3_kkfvo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="paredes/puerta4" unique_id=637093528]
+texture_filter = 1
+position = Vector2(82, 44)
+scale = Vector2(0.98437506, 1.4980468)
+sprite_frames = SubResource("SpriteFrames_0mymv")
+animation = &"Puerta Costado"
+autoplay = "Puerta Costado"
+frame_progress = 0.6330263
+
+[node name="puerta2" type="TileMapLayer" parent="paredes" unique_id=1824401762]
+position = Vector2(193, 0)
+tile_map_data = PackedByteArray("AAD0//X/AAAAAAAAAAD0//b/AAAAAAEAAAD1//X/AAABAAAAAAD1//b/AAABAAEAAADw//X/AAAAAAAAAADw//b/AAAAAAEAAADx//X/AAABAAAAAADx//b/AAABAAEAAAA=")
+tile_set = ExtResource("3_kkfvo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="paredes/puerta2" unique_id=125033134]
+texture_filter = 1
+position = Vector2(-208, -168.25)
+scale = Vector2(1.2031252, 1.2734377)
+sprite_frames = SubResource("SpriteFrames_0mymv")
+animation = &"Puerta Cerrada"
+autoplay = "Puerta Cerrada"
+frame_progress = 0.82690835
+
+[node name="puerta3" type="TileMapLayer" parent="paredes" unique_id=1222803084]
+position = Vector2(383, -1)
+tile_map_data = PackedByteArray("AAD0//X/AAAAAAAAAAD0//b/AAAAAAEAAAD1//X/AAABAAAAAAD1//b/AAABAAEAAADw//X/AAAAAAAAAADw//b/AAAAAAEAAADx//X/AAABAAAAAADx//b/AAABAAEAAAA=")
+tile_set = ExtResource("3_kkfvo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="paredes/puerta3" unique_id=474353421]
+texture_filter = 1
+position = Vector2(-208, -168.25)
+scale = Vector2(1.2031252, 1.2734377)
+sprite_frames = SubResource("SpriteFrames_0mymv")
+animation = &"Puerta Abierta"
+autoplay = "Puerta Abierta"
+frame_progress = 0.0066629583
+
+[node name="paredcostado" type="TileMapLayer" parent="paredes" unique_id=2122512347]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="paredes/paredcostado" unique_id=1793875477]
+sprite_frames = SubResource("SpriteFrames_8cxyx")
+
+[node name="Area2D" type="Area2D" parent="paredes" unique_id=1885991532]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="paredes/Area2D" unique_id=279273111]
+position = Vector2(0.5, -160.5)
+shape = SubResource("RectangleShape2D_8cxyx")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="paredes/Area2D" unique_id=971705619]
+position = Vector2(-128, 145.5)
+shape = SubResource("RectangleShape2D_658jc")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="paredes/Area2D" unique_id=288474972]
+position = Vector2(-300.5, 2)
+shape = SubResource("RectangleShape2D_xuxf8")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="paredes/Area2D" unique_id=1868684206]
+position = Vector2(300, 66)
+shape = SubResource("RectangleShape2D_xuxf8")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="paredes/Area2D" unique_id=1240942242]
+position = Vector2(192, 48)
+shape = SubResource("RectangleShape2D_jfhai")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="paredes/Area2D" unique_id=268549953]
+position = Vector2(90.5, 47)
+shape = SubResource("RectangleShape2D_i4kjx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1436545151]
+position = Vector2(0, -16)
+zoom = Vector2(1.995, 1.855)
+limit_left = -288
+limit_top = -192
+limit_right = 288
+limit_bottom = 160
