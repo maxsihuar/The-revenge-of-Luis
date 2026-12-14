@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://cwon70xbjbeth"]
+
+[ext_resource type="Script" uid="uid://b5321ybsf8lb5" path="res://Scripts/pause_menu.gd" id="1_emv3i"]
+[ext_resource type="Shader" uid="uid://c02lx8bxy0vva" path="res://Shaders/pause_menu.gdshader" id="2_k0w1u"]
+[ext_resource type="FontFile" uid="uid://dbxd0y4xybjcr" path="res://Assets/Fonts/JMH Typewriter.ttf" id="3_1och7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yqf6t"]
+shader = ExtResource("2_k0w1u")
+shader_parameter/resolucion_vertical = 350.000013775
+shader_parameter/color_velo = Color(0.69803923, 0.49019608, 0.45490196, 0.4627451)
+shader_parameter/intensidad_velo = 0.1390000066025
+shader_parameter/desaturacion = 0.50000002375
+shader_parameter/grano_retro = 0.050000002375
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=231149299]
+process_mode = 3
+layer = 10
+script = ExtResource("1_emv3i")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1578056821]
+material = SubResource("ShaderMaterial_yqf6t")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0.5137255)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1625257172]
+custom_minimum_size = Vector2(500, 45)
+offset_left = 24.0
+offset_top = 403.0
+offset_right = 524.0
+offset_bottom = 578.0
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Continue" type="Button" parent="VBoxContainer" unique_id=1270067120]
+custom_minimum_size = Vector2(350, 45)
+custom_maximum_size = Vector2(400, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("3_1och7")
+theme_override_font_sizes/font_size = 20
+text = "Continuar
+"
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=564930470]
+custom_minimum_size = Vector2(350, 45)
+custom_maximum_size = Vector2(500, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("3_1och7")
+theme_override_font_sizes/font_size = 20
+text = "Configuracion"
+
+[node name="Exit" type="Button" parent="VBoxContainer" unique_id=771926489]
+custom_minimum_size = Vector2(350, 45)
+custom_maximum_size = Vector2(400, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("3_1och7")
+theme_override_font_sizes/font_size = 20
+text = "Salir
+
+"
+
+[node name="Label" type="Label" parent="." unique_id=1761410976]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -515.0
+offset_top = 40.0
+offset_right = -29.0
+offset_bottom = 228.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("3_1och7")
+theme_override_font_sizes/font_size = 70
+text = "The revenger
+ of Luis"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelAct" type="Label" parent="." unique_id=1803987621]
+offset_left = 27.0
+offset_top = 28.0
+offset_right = 147.0
+offset_bottom = 56.0
+theme_override_fonts/font = ExtResource("3_1och7")
+theme_override_font_sizes/font_size = 20
+text = "Hola Mundo"

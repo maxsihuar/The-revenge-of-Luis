@@ -11,8 +11,14 @@ config_version=5
 [application]
 
 config/name="The revenger of Luis"
+run/main_scene="uid://cwon70xbjbeth"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+PauseMenu="*uid://cwon70xbjbeth"
+SistemaDialogos="*uid://ep1w23kwq5x8"
 
 [display]
 

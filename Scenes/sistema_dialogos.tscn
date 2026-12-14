@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://ep1w23kwq5x8"]
+
+[ext_resource type="Script" uid="uid://da0ohg3xoycmk" path="res://Scripts/DialogSystem.gd" id="1_2n5g0"]
+[ext_resource type="FontFile" uid="uid://g2l10egnbkbu" path="res://Assets/Fonts/JMH Typewriter-Bold.ttf" id="2_tqqxh"]
+[ext_resource type="FontFile" uid="uid://dbxd0y4xybjcr" path="res://Assets/Fonts/JMH Typewriter.ttf" id="3_gw7mm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yqf6t"]
+bg_color = Color(1, 1, 1, 0.5882353)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.078431375, 0.078431375, 0.078431375, 0.5882353)
+
+[node name="SistemaDialogos" type="CanvasLayer" unique_id=1869481565]
+layer = 8
+script = ExtResource("1_2n5g0")
+
+[node name="ContenedorDialogo" type="PanelContainer" parent="." unique_id=2115399267]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = -146.0
+offset_right = -13.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_styles/panel = SubResource("StyleBoxFlat_yqf6t")
+
+[node name="Margen" type="MarginContainer" parent="ContenedorDialogo" unique_id=424144099]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Fila" type="HBoxContainer" parent="ContenedorDialogo/Margen" unique_id=825689458]
+layout_mode = 2
+
+[node name="ColumnaTexto" type="VBoxContainer" parent="ContenedorDialogo/Margen/Fila" unique_id=1283316205]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NombreHablante" type="Label" parent="ContenedorDialogo/Margen/Fila/ColumnaTexto" unique_id=757105846]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.16862746, 0.11372549, 1)
+theme_override_fonts/font = ExtResource("2_tqqxh")
+theme_override_font_sizes/font_size = 15
+text = "Sistema Cabina"
+
+[node name="TextoDialogo" type="RichTextLabel" parent="ContenedorDialogo/Margen/Fila/ColumnaTexto" unique_id=1759145444]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(0.09411765, 0.09411765, 0.09411765, 1)
+theme_override_fonts/normal_font = ExtResource("3_gw7mm")
+text = "Lorem Ipsun dolor Sit"
+
+[node name="IndicadorContinuar" type="Label" parent="ContenedorDialogo/Margen/Fila/ColumnaTexto" unique_id=402890081]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.05882353, 0.05882353, 0.05882353, 1)
+text = "Algo"
+horizontal_alignment = 2
